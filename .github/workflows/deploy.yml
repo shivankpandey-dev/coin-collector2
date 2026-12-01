@@ -1,0 +1,6 @@
+        uses: actions/checkout@v5
+
+      - name: Node.js setup
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
